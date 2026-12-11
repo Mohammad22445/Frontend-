@@ -1,0 +1,11 @@
+.hero {
+    height: 100vh;
+     width: 100%;
+     background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapers.com%2Fimages%2Fhd%2Fphotography-nature-background-h2ifm0bbe638sw4p.jpg&f=1&nofb=1&ipt=17f6582c9814f69c0a9277c8209cccec95c6a4cf73e468c4f9e8336759fd7cb1&ipo=images");    
+background-position: center center;
+background-size: cover;
+}
+
+.hero-card {
+    padding: 1em;
+}
