@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Winkel | CSS Grid</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#">MO's Winkel</a>
+    </header>
+
+    <nav class="site-nav" aria-label="Hoofdnavigatie">
+      <a href="#">Home</a>
+      <a href="#producten">Producten</a>
+      <a href="#categorieen">Categorieën</a>
+      <a href="#footer">Contact</a>
+    </nav>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Nieuw seizoen</p>
+        <h1 id="hero-title">Ontdek onze favorieten</h1>
+        <p>Een selectie van fijne producten voor thuis en onderweg.</p>
+        <a class="button" href="#producten">Bekijk producten</a>
+      </section>
+
+      <aside class="categories" id="categorieen" aria-labelledby="categories-title">
+        <h2 id="categories-title">Categorieën</h2>
+        <ul>
+          <li><a href="#producten">Processors</a></li>
+          <li><a href="#producten">Videokaarten</a></li>
+          <li><a href="#producten">Geheugen</a></li>
+          <li><a href="#producten">Opslag</a></li>
+        </ul>
+      </aside>
+
+      <section class="products" id="producten" aria-labelledby="products-title">
+        <h2 id="products-title">PC-componenten</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image image-one" aria-hidden="true"></div>
+            <h3>Processor (CPU)</h3>
+            <p>AMD Ryzen 5 7600 - 6 cores, geschikt voor gaming en dagelijks gebruik.</p>
+            <p class="price">€ 189,00</p>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-two" aria-hidden="true"></div>
+            <h3>Videokaart (GPU)</h3>
+            <p>NVIDIA GeForce RTX 4070 SUPER - krachtige graphics voor hoge resoluties.</p>
+            <p class="price">€ 649,00</p>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-three" aria-hidden="true"></div>
+            <h3>Moederbord</h3>
+            <p>AM5-moederbord met DDR5-ondersteuning en snelle aansluitingen.</p>
+            <p class="price">€ 159,00</p>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-four" aria-hidden="true"></div>
+            <h3>Werkgeheugen (RAM)</h3>
+            <p>32 GB DDR5-geheugen (2 x 16 GB) voor soepel multitasken.</p>
+            <p class="price">€ 449,00</p>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-five" aria-hidden="true"></div>
+            <h3>SSD-opslag</h3>
+            <p>1 TB NVMe M.2 SSD voor snel opstarten en korte laadtijden.</p>
+            <p class="price">€ 74,00</p>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-six" aria-hidden="true"></div>
+            <h3>Voeding (PSU)</h3>
+            <p>750 W 80+ Gold-voeding voor een stabiele pc-build.</p>
+            <p class="price">€ 109,00</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <p>&copy; 2026 Winkel</p>
+    </footer>
+  </body>
+</html>
